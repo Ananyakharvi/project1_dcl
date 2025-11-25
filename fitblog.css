@@ -1,0 +1,151 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    .navbar {
+        display: flex;
+        justify-content: space-around;
+        height: 50px;
+        border-bottom: 3px solid black;
+        align-items: center;
+        width: 100%;
+
+
+
+        .head {
+            display: flex;
+            gap: 20px;
+
+            a {
+                font-size: 20px;
+                text-decoration: none;
+                color: black;
+
+            }
+
+        }
+
+        .icons {
+            font-size: 20px;
+            display: flex;
+            gap: 20px;
+
+        }
+    }
+
+    .title {
+        display: flex;
+        gap: 20px;
+
+        img {
+            width: 50px;
+            height: 50px;
+        }
+
+        h1 {
+            font-size: 50px;
+            color: rgb(7, 7, 55);
+        }
+    }
+
+    .subnavbar {
+        display: flex;
+        gap: 30px;
+
+        a {
+            text-decoration: none;
+            font-size: 20px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color: black;
+            font-weight: bold;
+
+        }
+    }
+
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        width: 72%;
+        align-items: center;
+
+        .card {
+            width: 350px;
+            border: 1px solid black;
+
+            img {
+                height: 250px;
+                width: 350px;
+            }
+
+            h2 {
+                font-size: 22px;
+                color: rgb(9, 9, 70);
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            }
+
+            .p1 {
+                font-size: 15px;
+                font-family: cursive;
+                text-align: justify;
+                border-bottom: 2px solid rgb(133, 16, 36);
+
+            }
+
+            .p2 {
+                color: grey;
+                font-weight: bold;
+            }
+        }
+    }
+
+    .footer {
+        background-color: rgb(9, 9, 85);
+        width: 100%;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        height : 250px;
+        align-items: center;
+        gap: 20px;
+        justify-content: center;
+
+
+        .image {
+            img {
+                height: 80px;
+                width: 80px;
+                
+               
+            }
+
+            h2 {
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 20px;
+                 border-top: 2px solid white;
+                 width: 100%;
+                 padding-top: 20px;
+            }
+        }
+
+
+        .social {
+            display: flex;
+            gap : 10px;
+            i {
+                font-size: 30px;
+                background-color: grey;
+                color: black;
+            }
+        }
+
+    }
+
+}
